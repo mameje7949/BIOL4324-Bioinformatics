@@ -1,0 +1,49 @@
+Analysis complete for SRR5860573.subsamp_1.fastq
+Analysis complete for SRR5860573.subsamp_2.fastq
+Analysis complete for SRR5860583.subsamp_1.fastq
+Analysis complete for SRR5860583.subsamp_2.fastq
+Analysis complete for SRR5860645.subsamp_1.fastq
+Analysis complete for SRR5860645.subsamp_2.fastq
+Analysis complete for SRR5860660.subsamp_1.fastq
+Analysis complete for SRR5860660.subsamp_2.fastq
+Analysis complete for SRR5860661.subsamp_1.fastq
+Analysis complete for SRR5860661.subsamp_2.fastq
+Analysis complete for SRR5860663.subsamp_1.fastq
+Analysis complete for SRR5860663.subsamp_2.fastq
+Analysis complete for SRR5860665.subsamp_1.fastq
+Analysis complete for SRR5860665.subsamp_2.fastq
+Analysis complete for SRR5860666.subsamp_1.fastq
+Analysis complete for SRR5860666.subsamp_2.fastq
+Analysis complete for SRR5860667.subsamp_1.fastq
+Analysis complete for SRR5860667.subsamp_2.fastq
+Analysis complete for SRR5860672.subsamp_1.fastq
+Analysis complete for SRR5860672.subsamp_2.fastq
+Analysis complete for SRR5860673.subsamp_1.fastq
+Analysis complete for SRR5860673.subsamp_2.fastq
+Analysis complete for SRR5860674.subsamp_1.fastq
+Analysis complete for SRR5860674.subsamp_2.fastq
+Analysis complete for SRR5860675.subsamp_1.fastq
+Analysis complete for SRR5860675.subsamp_2.fastq
+Analysis complete for SRR5860676.subsamp_1.fastq
+Analysis complete for SRR5860676.subsamp_2.fastq
+ref_seq_len = 306206308
+count = 0, 88380984, 153103154, 217825324, 306206308
+BWT[4690535] = 4
+CP_SHIFT = 6, CP_MASK = 63
+sizeof CP_OCC = 64
+max_occ_ind = 4784473
+Aligning sample: SRR5860573.subsamp
+Aligning sample: SRR5860583.subsamp
+Aligning sample: SRR5860645.subsamp
+Aligning sample: SRR5860660.subsamp
+Aligning sample: SRR5860661.subsamp
+Aligning sample: SRR5860663.subsamp
+Aligning sample: SRR5860665.subsamp
+Aligning sample: SRR5860666.subsamp
+Aligning sample: SRR5860667.subsamp
+Aligning sample: SRR5860672.subsamp
+Aligning sample: SRR5860673.subsamp
+Aligning sample: SRR5860674.subsamp
+Aligning sample: SRR5860675.subsamp
+Aligning sample: SRR5860676.subsamp
+Alignment complete!

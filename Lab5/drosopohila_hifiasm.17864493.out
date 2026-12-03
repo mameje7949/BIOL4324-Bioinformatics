@@ -1,0 +1,23 @@
+Searching for miniprot in the path where compleasm.py is located
+Searching for miniprot in the current execution path
+Searching for miniprot in $PATH
+Searching for hmmsearch in the path where compleasm.py is located
+Searching for hmmsearch in the current execution path
+Searching for hmmsearch in $PATH
+miniprot execute command:
+ /usr/local/bin/miniprot
+lineage: drosophila_odb12
+hmmsearch execute command:
+ /usr/bin/hmmsearch
+
+S:98.55%, 9212
+D:0.05%, 5
+F:0.99%, 93
+I:0.00%, 0
+M:0.41%, 38
+N:9348
+
+## Download lineage: 0.00(s)
+## Run miniprot: 0.00(s)
+## Analyze miniprot: 730.72(s)
+## Total runtime: 730.72(s)

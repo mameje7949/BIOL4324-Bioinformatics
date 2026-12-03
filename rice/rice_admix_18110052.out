@@ -1,0 +1,6 @@
+ref_seq_len = 747591310
+count = 0, 210934799, 373795655, 536656511, 747591310
+BWT[319728235] = 4
+CP_SHIFT = 6, CP_MASK = 63
+sizeof CP_OCC = 64
+max_occ_ind = 11681114

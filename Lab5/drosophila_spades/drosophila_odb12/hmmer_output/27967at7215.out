@@ -1,0 +1,24 @@
+#                                                                                                                                    --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                        ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+27967at7215_1041015_0:00109a|NODE_319_length_102572_cov_9.793905:39784-52418 -            877 27967                -            871         0 2061.8   0.1   1   1         0         0 2061.6   0.1     1   871     1   877     1   877 0.99 -
+27967at7215_28584_0:001cda|NODE_319_length_102572_cov_9.793905:39784-52418   -            877 27967                -            871         0 2061.8   0.1   1   1         0         0 2061.6   0.1     1   871     1   877     1   877 0.99 -
+27967at7215_30019_0:001a08|NODE_319_length_102572_cov_9.793905:39787-52418   -            877 27967                -            871         0 2061.8   0.1   1   1         0         0 2061.6   0.1     1   871     1   877     1   877 0.99 -
+27967at7215_42026_0:001bce|NODE_319_length_102572_cov_9.793905:39784-52418   -            877 27967                -            871         0 2061.8   0.1   1   1         0         0 2061.6   0.1     1   871     1   877     1   877 0.99 -
+27967at7215_7266_0:002a79|NODE_319_length_102572_cov_9.793905:39784-52418    -            877 27967                -            871         0 2061.8   0.1   1   1         0         0 2061.6   0.1     1   871     1   877     1   877 0.99 -
+27967at7215_7274_0:0022ab|NODE_319_length_102572_cov_9.793905:39784-52418    -            877 27967                -            871         0 2061.8   0.1   1   1         0         0 2061.6   0.1     1   871     1   877     1   877 0.99 -
+27967at7215_7291_0:002a1e|NODE_319_length_102572_cov_9.793905:39787-52418    -            877 27967                -            871         0 2061.8   0.1   1   1         0         0 2061.6   0.1     1   871     1   877     1   877 0.99 -
+27967at7215_125945_0:00242c|NODE_319_length_102572_cov_9.793905:39784-52418  -            896 27967                -            871         0 2026.4  10.6   1   1         0         0 2024.2  10.6     1   871     1   896     1   896 0.98 -
+27967at7215_7227_0:0029d8|NODE_319_length_102572_cov_9.793905:39784-52418    -            897 27967                -            871         0 2024.7  17.0   1   1         0         0 2017.8  17.0     1   871     1   897     1   897 0.99 -
+27967at7215_7217_0:003680|NODE_319_length_102572_cov_9.793905:43375-52418    -            828 27967                -            871         0 1956.3   0.1   1   1         0         0 1956.1   0.1     1   822     1   828     1   828 0.99 -
+27967at7215_2848634_0:002fa0|NODE_319_length_102572_cov_9.793905:49892-50811 -            284 27967                -            871    2e-200  656.9   1.0   1   1  2.4e-200  2.4e-200  656.6   1.0    49   326     7   284     3   284 1.00 -
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/27967at7215.hmm
+# Target file:     -
+# Option settings: /usr/bin/hmmsearch --domtblout drosophila_spades/drosophila_odb12/hmmer_output/27967at7215.out --cpu 1 /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/27967at7215.hmm - 
+# Current dir:     /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5
+# Date:            Mon Oct  5 12:44:11 2026
+# [ok]

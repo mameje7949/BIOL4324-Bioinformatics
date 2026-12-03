@@ -1,0 +1,17 @@
+PCAngsd v1.36.4
+Time: 29/10/2026 06:12:32
+Directory: /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab8
+Options:
+	--beagle dsech_wgs.beagle.gz
+	--out pcangsd_results
+	--admix
+
+Loaded 100520 sites and 32 samples.
+Number of sites after MAF filtering (0.05): 100520
+
+PCAngsd did not converge using 4 eigenvectors!
+Saved covariance matrix as pcangsd_results.cov
+Saved admixture proportions as pcangsd_results.admix.5.Q
+Saved ancestral allele frequencies proportions as pcangsd_results.admix.5.P
+
+Total elapsed time: 0m15s

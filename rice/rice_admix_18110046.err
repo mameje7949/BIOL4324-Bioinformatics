@@ -1,0 +1,73 @@
+Lmod has detected the following error: The following module(s) are unknown:
+"bwa"
+
+Please check the spelling or version number. Also try "module spider ..."
+It is also possible your cache file is out-of-date; it may help to try:
+  $ module --ignore_cache load "bwa"
+
+Also make sure that all modulefiles written in TCL start with the string
+#%Module
+
+
+
+Lmod has detected the following error: The following module(s) are unknown:
+"samtools"
+
+Please check the spelling or version number. Also try "module spider ..."
+It is also possible your cache file is out-of-date; it may help to try:
+  $ module --ignore_cache load "samtools"
+
+Also make sure that all modulefiles written in TCL start with the string
+#%Module
+
+
+
+Lmod has detected the following error: The following module(s) are unknown:
+"sra-toolkit"
+
+Please check the spelling or version number. Also try "module spider ..."
+It is also possible your cache file is out-of-date; it may help to try:
+  $ module --ignore_cache load "sra-toolkit"
+
+Also make sure that all modulefiles written in TCL start with the string
+#%Module
+
+
+
+
+gzip: Nipponbare.fa.gz: unexpected end of file
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 25: bwa: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 26: samtools: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 34: wgsim: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 35: bwa: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 35: samtools: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 36: samtools: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 40: wgsim: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 41: bwa: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 41: samtools: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 42: samtools: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 50: fasterq-dump: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 51: bwa: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 51: samtools: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 52: samtools: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 50: fasterq-dump: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 51: bwa: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 51: samtools: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 52: samtools: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 50: fasterq-dump: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 51: bwa: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 51: samtools: command not found
+/var/spool/slurm/slurmd/job18110046/slurm_script: line 52: samtools: command not found
+	-> angsd version: 0.940-dirty (htslib: 1.16) build(Oct 15 2026 15:59:41)
+	-> /project/stuckert/bioinformatics/software/angsd/angsd -GL 1 -out rice_wgs -nThreads 5 -ref /project/stuckert/mameje/BIOL4324-Bioinformatics/rice/Nipponbare.fa -bam /project/stuckert/mameje/BIOL4324-Bioinformatics/rice/rice_bams.txt -minMapQ 30 -minQ 20 -doMajorMinor 1 -SNP_pval 1e-6 -doMaf 1 -minMaf 0.05 -skipTriallelic 1 -doGlf 2 -doBcf 1 -dopost 1 -dogeno 1 -docounts 1 -r CM000138.1 
+	-> Inputtype is BAM/CRAM
+[E::hts_open_format] Failed to open file "/project/stuckert/mameje/BIOL4324-Bioinformatics/rice/Nipponbare_ref.sorted.bam" : No such file or directory
+	-> Problems opening file: '/project/stuckert/mameje/BIOL4324-Bioinformatics/rice/Nipponbare_ref.sorted.bam' will exit
+Traceback (most recent call last):
+  File "/project/stuckert/mameje/.local/bin/pcangsd", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/project/stuckert/mameje/.local/lib/python3.12/site-packages/pcangsd/main.py", line 203, in main
+    assert os.path.isfile(args.beagle), "Beagle file doesn't exist!"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Beagle file doesn't exist!

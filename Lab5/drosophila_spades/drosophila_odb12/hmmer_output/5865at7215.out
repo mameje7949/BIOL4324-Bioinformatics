@@ -1,0 +1,16 @@
+#                                                                                                                                --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                            accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                    ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+5865at7215_103775_0:001034|NODE_861_length_16096_cov_10.258421:4526-5070 -            117 5865                 -            116   1.7e-82  260.9   0.6   1   1   1.9e-82   1.9e-82  260.8   0.6     2   116     3   117     1   117 0.99 -
+5865at7215_198719_0:0016fd|NODE_861_length_16096_cov_10.258421:4526-5066 -            117 5865                 -            116   8.4e-75  236.2   0.5   1   1   9.3e-75   9.3e-75  236.0   0.5    11   116    12   117     2   117 0.95 -
+5865at7215_7232_0:001794|NODE_861_length_16096_cov_10.258421:4526-5066   -            117 5865                 -            116   8.4e-75  236.2   0.5   1   1   9.3e-75   9.3e-75  236.0   0.5    11   116    12   117     2   117 0.95 -
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/5865at7215.hmm
+# Target file:     -
+# Option settings: /usr/bin/hmmsearch --domtblout drosophila_spades/drosophila_odb12/hmmer_output/5865at7215.out --cpu 1 /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/5865at7215.hmm - 
+# Current dir:     /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5
+# Date:            Mon Oct  5 12:51:32 2026
+# [ok]

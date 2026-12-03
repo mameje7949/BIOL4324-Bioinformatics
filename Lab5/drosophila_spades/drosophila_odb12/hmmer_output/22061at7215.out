@@ -1,0 +1,20 @@
+#                                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                 accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                         ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+22061at7215_103775_0:000525|NODE_4_length_905674_cov_13.111767:694035-695592  -            456 22061                -            456         0 1065.4   4.5   1   1         0         0 1065.3   4.5     1   456     1   456     1   456 1.00 -
+22061at7215_198719_0:001276|NODE_4_length_905674_cov_13.111767:694035-695592  -            456 22061                -            456         0 1065.4   4.5   1   1         0         0 1065.3   4.5     1   456     1   456     1   456 1.00 -
+22061at7215_2848635_0:001980|NODE_4_length_905674_cov_13.111767:694035-695592 -            456 22061                -            456         0 1065.4   4.5   1   1         0         0 1065.3   4.5     1   456     1   456     1   456 1.00 -
+22061at7215_30044_0:00075d|NODE_4_length_905674_cov_13.111767:694035-695592   -            456 22061                -            456         0 1065.4   4.5   1   1         0         0 1065.3   4.5     1   456     1   456     1   456 1.00 -
+22061at7215_42026_0:001fb5|NODE_4_length_905674_cov_13.111767:694035-695592   -            456 22061                -            456         0 1065.4   4.5   1   1         0         0 1065.3   4.5     1   456     1   456     1   456 1.00 -
+22061at7215_7222_0:00043b|NODE_4_length_905674_cov_13.111767:694035-695592    -            456 22061                -            456         0 1065.4   4.5   1   1         0         0 1065.3   4.5     1   456     1   456     1   456 1.00 -
+22061at7215_2848634_0:002551|NODE_4_length_905674_cov_13.111767:695277-695592 -            106 22061                -            456   6.4e-70  225.0   2.7   1   1     7e-70     7e-70  224.9   2.7     1   106     1   106     1   106 1.00 -
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/22061at7215.hmm
+# Target file:     -
+# Option settings: /usr/bin/hmmsearch --domtblout drosophila_spades/drosophila_odb12/hmmer_output/22061at7215.out --cpu 1 /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/22061at7215.hmm - 
+# Current dir:     /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5
+# Date:            Mon Oct  5 12:42:19 2026
+# [ok]

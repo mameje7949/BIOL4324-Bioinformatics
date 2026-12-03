@@ -1,0 +1,18 @@
+PCAngsd v1.36.4
+Time: 23/11/2026 03:11:52
+Directory: /project/stuckert/mameje/BIOL4324-Bioinformatics/rice
+Options:
+	--beagle rice_wgs.beagle.gz
+	--out rice_pcangsd_results
+	--admix
+	--admix_K 2
+
+Loaded 188104 sites and 3 samples.
+Number of sites after MAF filtering (0.05): 188104
+
+PCAngsd converged in 10 iterations using 1 eigenvectors.
+Saved covariance matrix as rice_pcangsd_results.cov
+Saved admixture proportions as rice_pcangsd_results.admix.2.Q
+Saved ancestral allele frequencies proportions as rice_pcangsd_results.admix.2.P
+
+Total elapsed time: 0m13s

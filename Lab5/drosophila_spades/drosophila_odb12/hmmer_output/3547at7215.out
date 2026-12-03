@@ -1,0 +1,15 @@
+#                                                                                                                                    --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                        ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+3547at7215_103775_0:001d54|NODE_273_length_126319_cov_13.154170:84301-85106  -            127 3547                 -            127   2.1e-94  299.9   0.1   1   1   2.3e-94   2.3e-94  299.8   0.1     1   127     1   127     1   127 1.00 -
+3547at7215_2848634_0:001b15|NODE_273_length_126319_cov_13.154170:84301-85106 -            127 3547                 -            127   2.1e-94  299.9   0.1   1   1   2.3e-94   2.3e-94  299.8   0.1     1   127     1   127     1   127 1.00 -
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/3547at7215.hmm
+# Target file:     -
+# Option settings: /usr/bin/hmmsearch --domtblout drosophila_spades/drosophila_odb12/hmmer_output/3547at7215.out --cpu 1 /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/3547at7215.hmm - 
+# Current dir:     /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5
+# Date:            Mon Oct  5 12:43:03 2026
+# [ok]

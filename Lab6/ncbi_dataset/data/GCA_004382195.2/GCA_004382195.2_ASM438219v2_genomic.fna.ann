@@ -1,0 +1,759 @@
+153103154 379 11
+0 CM015602.1 Drosophila sechellia strain sech25 chromosome 2L, whole genome shotgun sequence
+0 24956976 4
+0 CM015603.1 Drosophila sechellia strain sech25 chromosome 2R, whole genome shotgun sequence
+24956976 21536224 6
+0 CM015604.1 Drosophila sechellia strain sech25 chromosome 3L, whole genome shotgun sequence
+46493200 28131630 5
+0 CM015605.1 Drosophila sechellia strain sech25 chromosome 3R, whole genome shotgun sequence
+74624830 30464902 3
+0 CM015600.1 Drosophila sechellia strain sech25 chromosome 4, whole genome shotgun sequence
+105089732 1277805 1
+0 CM015601.1 Drosophila sechellia strain sech25 chromosome X, whole genome shotgun sequence
+106367537 22909512 19
+0 NIFZ01000338.1 Drosophila sechellia strain sech25 2R_2, whole genome shotgun sequence
+129277049 1644607 0
+0 NIFZ01000007.1 Drosophila sechellia strain sech25 U_1, whole genome shotgun sequence
+130921656 35204 0
+0 NIFZ01000016.1 Drosophila sechellia strain sech25 U_10, whole genome shotgun sequence
+130956860 29130 0
+0 NIFZ01000106.1 Drosophila sechellia strain sech25 U_100, whole genome shotgun sequence
+130985990 28971 0
+0 NIFZ01000107.1 Drosophila sechellia strain sech25 U_101, whole genome shotgun sequence
+131014961 33151 0
+0 NIFZ01000108.1 Drosophila sechellia strain sech25 U_102, whole genome shotgun sequence
+131048112 42579 0
+0 NIFZ01000109.1 Drosophila sechellia strain sech25 U_103, whole genome shotgun sequence
+131090691 52668 0
+0 NIFZ01000110.1 Drosophila sechellia strain sech25 U_104, whole genome shotgun sequence
+131143359 90106 0
+0 NIFZ01000111.1 Drosophila sechellia strain sech25 U_105, whole genome shotgun sequence
+131233465 25000 0
+0 NIFZ01000112.1 Drosophila sechellia strain sech25 U_106, whole genome shotgun sequence
+131258465 104084 0
+0 NIFZ01000113.1 Drosophila sechellia strain sech25 U_107, whole genome shotgun sequence
+131362549 21353 0
+0 NIFZ01000115.1 Drosophila sechellia strain sech25 U_109, whole genome shotgun sequence
+131383902 13020 0
+0 NIFZ01000018.1 Drosophila sechellia strain sech25 U_12, whole genome shotgun sequence
+131396922 123848 0
+0 NIFZ01000126.1 Drosophila sechellia strain sech25 U_120, whole genome shotgun sequence
+131520770 27833 0
+0 NIFZ01000127.1 Drosophila sechellia strain sech25 U_121, whole genome shotgun sequence
+131548603 18539 0
+0 NIFZ01000128.1 Drosophila sechellia strain sech25 U_122, whole genome shotgun sequence
+131567142 36481 0
+0 NIFZ01000130.1 Drosophila sechellia strain sech25 U_124, whole genome shotgun sequence
+131603623 51784 0
+0 NIFZ01000132.1 Drosophila sechellia strain sech25 U_126, whole genome shotgun sequence
+131655407 22982 0
+0 NIFZ01000133.1 Drosophila sechellia strain sech25 U_127, whole genome shotgun sequence
+131678389 49476 0
+0 NIFZ01000134.1 Drosophila sechellia strain sech25 U_128, whole genome shotgun sequence
+131727865 104365 0
+0 NIFZ01000135.1 Drosophila sechellia strain sech25 U_129, whole genome shotgun sequence
+131832230 53419 0
+0 NIFZ01000019.1 Drosophila sechellia strain sech25 U_13, whole genome shotgun sequence
+131885649 40606 0
+0 NIFZ01000138.1 Drosophila sechellia strain sech25 U_132, whole genome shotgun sequence
+131926255 62583 0
+0 NIFZ01000143.1 Drosophila sechellia strain sech25 U_137, whole genome shotgun sequence
+131988838 31800 0
+0 NIFZ01000145.1 Drosophila sechellia strain sech25 U_139, whole genome shotgun sequence
+132020638 32375 0
+0 NIFZ01000020.1 Drosophila sechellia strain sech25 U_14, whole genome shotgun sequence
+132053013 25084 0
+0 NIFZ01000149.1 Drosophila sechellia strain sech25 U_143, whole genome shotgun sequence
+132078097 32654 0
+0 NIFZ01000153.1 Drosophila sechellia strain sech25 U_147, whole genome shotgun sequence
+132110751 19714 0
+0 NIFZ01000155.1 Drosophila sechellia strain sech25 U_149, whole genome shotgun sequence
+132130465 33375 0
+0 NIFZ01000021.1 Drosophila sechellia strain sech25 U_15, whole genome shotgun sequence
+132163840 86806 0
+0 NIFZ01000156.1 Drosophila sechellia strain sech25 U_150, whole genome shotgun sequence
+132250646 21214 0
+0 NIFZ01000157.1 Drosophila sechellia strain sech25 U_151, whole genome shotgun sequence
+132271860 23635 0
+0 NIFZ01000161.1 Drosophila sechellia strain sech25 U_155, whole genome shotgun sequence
+132295495 21847 0
+0 NIFZ01000162.1 Drosophila sechellia strain sech25 U_156, whole genome shotgun sequence
+132317342 77904 0
+0 NIFZ01000164.1 Drosophila sechellia strain sech25 U_158, whole genome shotgun sequence
+132395246 19585 0
+0 NIFZ01000022.1 Drosophila sechellia strain sech25 U_16, whole genome shotgun sequence
+132414831 18543 0
+0 NIFZ01000167.1 Drosophila sechellia strain sech25 U_161, whole genome shotgun sequence
+132433374 132899 0
+0 NIFZ01000168.1 Drosophila sechellia strain sech25 U_162, whole genome shotgun sequence
+132566273 89594 0
+0 NIFZ01000169.1 Drosophila sechellia strain sech25 U_163, whole genome shotgun sequence
+132655867 36475 0
+0 NIFZ01000170.1 Drosophila sechellia strain sech25 U_164, whole genome shotgun sequence
+132692342 189074 0
+0 NIFZ01000171.1 Drosophila sechellia strain sech25 U_165, whole genome shotgun sequence
+132881416 36095 0
+0 NIFZ01000172.1 Drosophila sechellia strain sech25 U_166, whole genome shotgun sequence
+132917511 32595 0
+0 NIFZ01000173.1 Drosophila sechellia strain sech25 U_167, whole genome shotgun sequence
+132950106 76518 0
+0 NIFZ01000174.1 Drosophila sechellia strain sech25 U_168, whole genome shotgun sequence
+133026624 41352 0
+0 NIFZ01000175.1 Drosophila sechellia strain sech25 U_169, whole genome shotgun sequence
+133067976 65929 0
+0 NIFZ01000023.1 Drosophila sechellia strain sech25 U_17, whole genome shotgun sequence
+133133905 31348 0
+0 NIFZ01000179.1 Drosophila sechellia strain sech25 U_173, whole genome shotgun sequence
+133165253 28931 0
+0 NIFZ01000180.1 Drosophila sechellia strain sech25 U_174, whole genome shotgun sequence
+133194184 33238 0
+0 NIFZ01000181.1 Drosophila sechellia strain sech25 U_175, whole genome shotgun sequence
+133227422 36321 0
+0 NIFZ01000182.1 Drosophila sechellia strain sech25 U_176, whole genome shotgun sequence
+133263743 33198 0
+0 NIFZ01000183.1 Drosophila sechellia strain sech25 U_177, whole genome shotgun sequence
+133296941 29689 0
+0 NIFZ01000184.1 Drosophila sechellia strain sech25 U_178, whole genome shotgun sequence
+133326630 86171 0
+0 NIFZ01000185.1 Drosophila sechellia strain sech25 U_179, whole genome shotgun sequence
+133412801 37239 0
+0 NIFZ01000024.1 Drosophila sechellia strain sech25 U_18, whole genome shotgun sequence
+133450040 36210 0
+0 NIFZ01000186.1 Drosophila sechellia strain sech25 U_180, whole genome shotgun sequence
+133486250 33579 0
+0 NIFZ01000188.1 Drosophila sechellia strain sech25 U_182, whole genome shotgun sequence
+133519829 59238 0
+0 NIFZ01000190.1 Drosophila sechellia strain sech25 U_184, whole genome shotgun sequence
+133579067 55730 0
+0 NIFZ01000191.1 Drosophila sechellia strain sech25 U_185, whole genome shotgun sequence
+133634797 74968 0
+0 NIFZ01000192.1 Drosophila sechellia strain sech25 U_186, whole genome shotgun sequence
+133709765 26121 0
+0 NIFZ01000193.1 Drosophila sechellia strain sech25 U_187, whole genome shotgun sequence
+133735886 131742 0
+0 NIFZ01000194.1 Drosophila sechellia strain sech25 U_188, whole genome shotgun sequence
+133867628 35523 0
+0 NIFZ01000195.1 Drosophila sechellia strain sech25 U_189, whole genome shotgun sequence
+133903151 93880 0
+0 NIFZ01000025.1 Drosophila sechellia strain sech25 U_19, whole genome shotgun sequence
+133997031 65494 0
+0 NIFZ01000196.1 Drosophila sechellia strain sech25 U_190, whole genome shotgun sequence
+134062525 20161 0
+0 NIFZ01000197.1 Drosophila sechellia strain sech25 U_191, whole genome shotgun sequence
+134082686 90559 0
+0 NIFZ01000198.1 Drosophila sechellia strain sech25 U_192, whole genome shotgun sequence
+134173245 21375 0
+0 NIFZ01000199.1 Drosophila sechellia strain sech25 U_193, whole genome shotgun sequence
+134194620 32785 0
+0 NIFZ01000200.1 Drosophila sechellia strain sech25 U_194, whole genome shotgun sequence
+134227405 21016 0
+0 NIFZ01000201.1 Drosophila sechellia strain sech25 U_195, whole genome shotgun sequence
+134248421 38001 0
+0 NIFZ01000202.1 Drosophila sechellia strain sech25 U_196, whole genome shotgun sequence
+134286422 22184 0
+0 NIFZ01000203.1 Drosophila sechellia strain sech25 U_197, whole genome shotgun sequence
+134308606 24406 0
+0 NIFZ01000204.1 Drosophila sechellia strain sech25 U_198, whole genome shotgun sequence
+134333012 75076 0
+0 NIFZ01000205.1 Drosophila sechellia strain sech25 U_199, whole genome shotgun sequence
+134408088 168616 0
+0 NIFZ01000008.1 Drosophila sechellia strain sech25 U_2, whole genome shotgun sequence
+134576704 31436 0
+0 NIFZ01000026.1 Drosophila sechellia strain sech25 U_20, whole genome shotgun sequence
+134608140 33618 0
+0 NIFZ01000206.1 Drosophila sechellia strain sech25 U_200, whole genome shotgun sequence
+134641758 39467 0
+0 NIFZ01000207.1 Drosophila sechellia strain sech25 U_201, whole genome shotgun sequence
+134681225 52945 0
+0 NIFZ01000208.1 Drosophila sechellia strain sech25 U_202, whole genome shotgun sequence
+134734170 33026 0
+0 NIFZ01000209.1 Drosophila sechellia strain sech25 U_203, whole genome shotgun sequence
+134767196 20805 0
+0 NIFZ01000210.1 Drosophila sechellia strain sech25 U_204, whole genome shotgun sequence
+134788001 105865 0
+0 NIFZ01000211.1 Drosophila sechellia strain sech25 U_205, whole genome shotgun sequence
+134893866 69793 0
+0 NIFZ01000212.1 Drosophila sechellia strain sech25 U_206, whole genome shotgun sequence
+134963659 185202 0
+0 NIFZ01000213.1 Drosophila sechellia strain sech25 U_207, whole genome shotgun sequence
+135148861 181665 0
+0 NIFZ01000214.1 Drosophila sechellia strain sech25 U_208, whole genome shotgun sequence
+135330526 44298 0
+0 NIFZ01000215.1 Drosophila sechellia strain sech25 U_209, whole genome shotgun sequence
+135374824 35690 0
+0 NIFZ01000027.1 Drosophila sechellia strain sech25 U_21, whole genome shotgun sequence
+135410514 40168 0
+0 NIFZ01000216.1 Drosophila sechellia strain sech25 U_210, whole genome shotgun sequence
+135450682 27417 0
+0 NIFZ01000217.1 Drosophila sechellia strain sech25 U_211, whole genome shotgun sequence
+135478099 51662 0
+0 NIFZ01000218.1 Drosophila sechellia strain sech25 U_212, whole genome shotgun sequence
+135529761 105689 0
+0 NIFZ01000219.1 Drosophila sechellia strain sech25 U_213, whole genome shotgun sequence
+135635450 39669 0
+0 NIFZ01000220.1 Drosophila sechellia strain sech25 U_214, whole genome shotgun sequence
+135675119 37885 0
+0 NIFZ01000221.1 Drosophila sechellia strain sech25 U_215, whole genome shotgun sequence
+135713004 24233 0
+0 NIFZ01000222.1 Drosophila sechellia strain sech25 U_216, whole genome shotgun sequence
+135737237 33725 0
+0 NIFZ01000224.1 Drosophila sechellia strain sech25 U_218, whole genome shotgun sequence
+135770962 38926 0
+0 NIFZ01000225.1 Drosophila sechellia strain sech25 U_219, whole genome shotgun sequence
+135809888 52906 0
+0 NIFZ01000028.1 Drosophila sechellia strain sech25 U_22, whole genome shotgun sequence
+135862794 25274 0
+0 NIFZ01000226.1 Drosophila sechellia strain sech25 U_220, whole genome shotgun sequence
+135888068 40305 0
+0 NIFZ01000227.1 Drosophila sechellia strain sech25 U_221, whole genome shotgun sequence
+135928373 29281 0
+0 NIFZ01000228.1 Drosophila sechellia strain sech25 U_222, whole genome shotgun sequence
+135957654 19029 0
+0 NIFZ01000229.1 Drosophila sechellia strain sech25 U_223, whole genome shotgun sequence
+135976683 28985 0
+0 NIFZ01000230.1 Drosophila sechellia strain sech25 U_224, whole genome shotgun sequence
+136005668 21842 0
+0 NIFZ01000231.1 Drosophila sechellia strain sech25 U_225, whole genome shotgun sequence
+136027510 23954 0
+0 NIFZ01000232.1 Drosophila sechellia strain sech25 U_226, whole genome shotgun sequence
+136051464 31618 0
+0 NIFZ01000233.1 Drosophila sechellia strain sech25 U_227, whole genome shotgun sequence
+136083082 24380 0
+0 NIFZ01000234.1 Drosophila sechellia strain sech25 U_228, whole genome shotgun sequence
+136107462 52571 0
+0 NIFZ01000235.1 Drosophila sechellia strain sech25 U_229, whole genome shotgun sequence
+136160033 20492 0
+0 NIFZ01000029.1 Drosophila sechellia strain sech25 U_23, whole genome shotgun sequence
+136180525 45198 0
+0 NIFZ01000236.1 Drosophila sechellia strain sech25 U_230, whole genome shotgun sequence
+136225723 27458 0
+0 NIFZ01000237.1 Drosophila sechellia strain sech25 U_231, whole genome shotgun sequence
+136253181 22932 0
+0 NIFZ01000238.1 Drosophila sechellia strain sech25 U_232, whole genome shotgun sequence
+136276113 41499 0
+0 NIFZ01000239.1 Drosophila sechellia strain sech25 U_233, whole genome shotgun sequence
+136317612 35894 0
+0 NIFZ01000240.1 Drosophila sechellia strain sech25 U_234, whole genome shotgun sequence
+136353506 28586 0
+0 NIFZ01000241.1 Drosophila sechellia strain sech25 U_235, whole genome shotgun sequence
+136382092 32589 0
+0 NIFZ01000242.1 Drosophila sechellia strain sech25 U_236, whole genome shotgun sequence
+136414681 37762 0
+0 NIFZ01000243.1 Drosophila sechellia strain sech25 U_237, whole genome shotgun sequence
+136452443 98052 0
+0 NIFZ01000244.1 Drosophila sechellia strain sech25 U_238, whole genome shotgun sequence
+136550495 41930 0
+0 NIFZ01000245.1 Drosophila sechellia strain sech25 U_239, whole genome shotgun sequence
+136592425 30078 0
+0 NIFZ01000030.1 Drosophila sechellia strain sech25 U_24, whole genome shotgun sequence
+136622503 82114 0
+0 NIFZ01000246.1 Drosophila sechellia strain sech25 U_240, whole genome shotgun sequence
+136704617 29973 0
+0 NIFZ01000247.1 Drosophila sechellia strain sech25 U_241, whole genome shotgun sequence
+136734590 30722 0
+0 NIFZ01000248.1 Drosophila sechellia strain sech25 U_242, whole genome shotgun sequence
+136765312 28314 0
+0 NIFZ01000249.1 Drosophila sechellia strain sech25 U_243, whole genome shotgun sequence
+136793626 22370 0
+0 NIFZ01000250.1 Drosophila sechellia strain sech25 U_244, whole genome shotgun sequence
+136815996 72189 0
+0 NIFZ01000252.1 Drosophila sechellia strain sech25 U_246, whole genome shotgun sequence
+136888185 31799 0
+0 NIFZ01000253.1 Drosophila sechellia strain sech25 U_247, whole genome shotgun sequence
+136919984 19377 0
+0 NIFZ01000255.1 Drosophila sechellia strain sech25 U_249, whole genome shotgun sequence
+136939361 32065 0
+0 NIFZ01000031.1 Drosophila sechellia strain sech25 U_25, whole genome shotgun sequence
+136971426 71832 0
+0 NIFZ01000256.1 Drosophila sechellia strain sech25 U_250, whole genome shotgun sequence
+137043258 121565 0
+0 NIFZ01000258.1 Drosophila sechellia strain sech25 U_252, whole genome shotgun sequence
+137164823 45542 0
+0 NIFZ01000259.1 Drosophila sechellia strain sech25 U_253, whole genome shotgun sequence
+137210365 37078 0
+0 NIFZ01000260.1 Drosophila sechellia strain sech25 U_254, whole genome shotgun sequence
+137247443 39800 0
+0 NIFZ01000261.1 Drosophila sechellia strain sech25 U_255, whole genome shotgun sequence
+137287243 26447 0
+0 NIFZ01000262.1 Drosophila sechellia strain sech25 U_256, whole genome shotgun sequence
+137313690 38847 0
+0 NIFZ01000263.1 Drosophila sechellia strain sech25 U_257, whole genome shotgun sequence
+137352537 33190 0
+0 NIFZ01000264.1 Drosophila sechellia strain sech25 U_258, whole genome shotgun sequence
+137385727 32010 0
+0 NIFZ01000265.1 Drosophila sechellia strain sech25 U_259, whole genome shotgun sequence
+137417737 29530 0
+0 NIFZ01000032.1 Drosophila sechellia strain sech25 U_26, whole genome shotgun sequence
+137447267 62883 0
+0 NIFZ01000266.1 Drosophila sechellia strain sech25 U_260, whole genome shotgun sequence
+137510150 56826 0
+0 NIFZ01000267.1 Drosophila sechellia strain sech25 U_261, whole genome shotgun sequence
+137566976 36357 0
+0 NIFZ01000268.1 Drosophila sechellia strain sech25 U_262, whole genome shotgun sequence
+137603333 37327 0
+0 NIFZ01000269.1 Drosophila sechellia strain sech25 U_263, whole genome shotgun sequence
+137640660 24205 0
+0 NIFZ01000270.1 Drosophila sechellia strain sech25 U_264, whole genome shotgun sequence
+137664865 38152 0
+0 NIFZ01000271.1 Drosophila sechellia strain sech25 U_265, whole genome shotgun sequence
+137703017 39955 0
+0 NIFZ01000272.1 Drosophila sechellia strain sech25 U_266, whole genome shotgun sequence
+137742972 27876 0
+0 NIFZ01000273.1 Drosophila sechellia strain sech25 U_267, whole genome shotgun sequence
+137770848 37679 0
+0 NIFZ01000274.1 Drosophila sechellia strain sech25 U_268, whole genome shotgun sequence
+137808527 47113 0
+0 NIFZ01000275.1 Drosophila sechellia strain sech25 U_269, whole genome shotgun sequence
+137855640 32513 0
+0 NIFZ01000033.1 Drosophila sechellia strain sech25 U_27, whole genome shotgun sequence
+137888153 26844 0
+0 NIFZ01000276.1 Drosophila sechellia strain sech25 U_270, whole genome shotgun sequence
+137914997 39596 0
+0 NIFZ01000277.1 Drosophila sechellia strain sech25 U_271, whole genome shotgun sequence
+137954593 26233 0
+0 NIFZ01000278.1 Drosophila sechellia strain sech25 U_272, whole genome shotgun sequence
+137980826 26741 0
+0 NIFZ01000279.1 Drosophila sechellia strain sech25 U_273, whole genome shotgun sequence
+138007567 42816 0
+0 NIFZ01000280.1 Drosophila sechellia strain sech25 U_274, whole genome shotgun sequence
+138050383 29713 0
+0 NIFZ01000281.1 Drosophila sechellia strain sech25 U_275, whole genome shotgun sequence
+138080096 26299 0
+0 NIFZ01000282.1 Drosophila sechellia strain sech25 U_276, whole genome shotgun sequence
+138106395 76344 0
+0 NIFZ01000283.1 Drosophila sechellia strain sech25 U_277, whole genome shotgun sequence
+138182739 32161 0
+0 NIFZ01000284.1 Drosophila sechellia strain sech25 U_278, whole genome shotgun sequence
+138214900 31235 0
+0 NIFZ01000285.1 Drosophila sechellia strain sech25 U_279, whole genome shotgun sequence
+138246135 26909 0
+0 NIFZ01000034.1 Drosophila sechellia strain sech25 U_28, whole genome shotgun sequence
+138273044 25392 0
+0 NIFZ01000286.1 Drosophila sechellia strain sech25 U_280, whole genome shotgun sequence
+138298436 37439 0
+0 NIFZ01000287.1 Drosophila sechellia strain sech25 U_281, whole genome shotgun sequence
+138335875 37422 0
+0 NIFZ01000288.1 Drosophila sechellia strain sech25 U_282, whole genome shotgun sequence
+138373297 24853 0
+0 NIFZ01000289.1 Drosophila sechellia strain sech25 U_283, whole genome shotgun sequence
+138398150 30086 0
+0 NIFZ01000290.1 Drosophila sechellia strain sech25 U_284, whole genome shotgun sequence
+138428236 61201 0
+0 NIFZ01000291.1 Drosophila sechellia strain sech25 U_285, whole genome shotgun sequence
+138489437 26133 0
+0 NIFZ01000292.1 Drosophila sechellia strain sech25 U_286, whole genome shotgun sequence
+138515570 71616 0
+0 NIFZ01000293.1 Drosophila sechellia strain sech25 U_287, whole genome shotgun sequence
+138587186 27261 0
+0 NIFZ01000294.1 Drosophila sechellia strain sech25 U_288, whole genome shotgun sequence
+138614447 53396 0
+0 NIFZ01000295.1 Drosophila sechellia strain sech25 U_289, whole genome shotgun sequence
+138667843 32607 0
+0 NIFZ01000035.1 Drosophila sechellia strain sech25 U_29, whole genome shotgun sequence
+138700450 36611 0
+0 NIFZ01000296.1 Drosophila sechellia strain sech25 U_290, whole genome shotgun sequence
+138737061 26247 0
+0 NIFZ01000297.1 Drosophila sechellia strain sech25 U_291, whole genome shotgun sequence
+138763308 36114 0
+0 NIFZ01000298.1 Drosophila sechellia strain sech25 U_292, whole genome shotgun sequence
+138799422 19414 0
+0 NIFZ01000299.1 Drosophila sechellia strain sech25 U_293, whole genome shotgun sequence
+138818836 40942 0
+0 NIFZ01000300.1 Drosophila sechellia strain sech25 U_294, whole genome shotgun sequence
+138859778 29103 0
+0 NIFZ01000301.1 Drosophila sechellia strain sech25 U_295, whole genome shotgun sequence
+138888881 29444 0
+0 NIFZ01000302.1 Drosophila sechellia strain sech25 U_296, whole genome shotgun sequence
+138918325 27458 0
+0 NIFZ01000303.1 Drosophila sechellia strain sech25 U_297, whole genome shotgun sequence
+138945783 41384 0
+0 NIFZ01000304.1 Drosophila sechellia strain sech25 U_298, whole genome shotgun sequence
+138987167 574295 0
+0 NIFZ01000305.1 Drosophila sechellia strain sech25 U_299, whole genome shotgun sequence
+139561462 28664 0
+0 NIFZ01000009.1 Drosophila sechellia strain sech25 U_3, whole genome shotgun sequence
+139590126 34920 0
+0 NIFZ01000036.1 Drosophila sechellia strain sech25 U_30, whole genome shotgun sequence
+139625046 35566 0
+0 NIFZ01000306.1 Drosophila sechellia strain sech25 U_300, whole genome shotgun sequence
+139660612 26169 0
+0 NIFZ01000307.1 Drosophila sechellia strain sech25 U_301, whole genome shotgun sequence
+139686781 38764 0
+0 NIFZ01000308.1 Drosophila sechellia strain sech25 U_302, whole genome shotgun sequence
+139725545 53898 0
+0 NIFZ01000309.1 Drosophila sechellia strain sech25 U_303, whole genome shotgun sequence
+139779443 28440 0
+0 NIFZ01000311.1 Drosophila sechellia strain sech25 U_305, whole genome shotgun sequence
+139807883 20155 0
+0 NIFZ01000312.1 Drosophila sechellia strain sech25 U_306, whole genome shotgun sequence
+139828038 48886 0
+0 NIFZ01000313.1 Drosophila sechellia strain sech25 U_307, whole genome shotgun sequence
+139876924 23798 0
+0 NIFZ01000314.1 Drosophila sechellia strain sech25 U_308, whole genome shotgun sequence
+139900722 59989 0
+0 NIFZ01000315.1 Drosophila sechellia strain sech25 U_309, whole genome shotgun sequence
+139960711 27078 0
+0 NIFZ01000037.1 Drosophila sechellia strain sech25 U_31, whole genome shotgun sequence
+139987789 36998 0
+0 NIFZ01000316.1 Drosophila sechellia strain sech25 U_310, whole genome shotgun sequence
+140024787 43717 0
+0 NIFZ01000317.1 Drosophila sechellia strain sech25 U_311, whole genome shotgun sequence
+140068504 19772 0
+0 NIFZ01000318.1 Drosophila sechellia strain sech25 U_312, whole genome shotgun sequence
+140088276 132527 0
+0 NIFZ01000319.1 Drosophila sechellia strain sech25 U_313, whole genome shotgun sequence
+140220803 45143 0
+0 NIFZ01000320.1 Drosophila sechellia strain sech25 U_314, whole genome shotgun sequence
+140265946 26470 0
+0 NIFZ01000321.1 Drosophila sechellia strain sech25 U_315, whole genome shotgun sequence
+140292416 57028 0
+0 NIFZ01000322.1 Drosophila sechellia strain sech25 U_316, whole genome shotgun sequence
+140349444 28788 0
+0 NIFZ01000323.1 Drosophila sechellia strain sech25 U_317, whole genome shotgun sequence
+140378232 110609 0
+0 NIFZ01000324.1 Drosophila sechellia strain sech25 U_318, whole genome shotgun sequence
+140488841 807007 0
+0 NIFZ01000325.1 Drosophila sechellia strain sech25 U_319, whole genome shotgun sequence
+141295848 43544 0
+0 NIFZ01000038.1 Drosophila sechellia strain sech25 U_32, whole genome shotgun sequence
+141339392 17487 0
+0 NIFZ01000326.1 Drosophila sechellia strain sech25 U_320, whole genome shotgun sequence
+141356879 132346 0
+0 NIFZ01000327.1 Drosophila sechellia strain sech25 U_321, whole genome shotgun sequence
+141489225 45192 0
+0 NIFZ01000328.1 Drosophila sechellia strain sech25 U_322, whole genome shotgun sequence
+141534417 9306 0
+0 NIFZ01000329.1 Drosophila sechellia strain sech25 U_323, whole genome shotgun sequence
+141543723 26677 0
+0 NIFZ01000330.1 Drosophila sechellia strain sech25 U_324, whole genome shotgun sequence
+141570400 49808 0
+0 NIFZ01000331.1 Drosophila sechellia strain sech25 U_325, whole genome shotgun sequence
+141620208 34073 0
+0 NIFZ01000332.1 Drosophila sechellia strain sech25 U_326, whole genome shotgun sequence
+141654281 27257 0
+0 NIFZ01000333.1 Drosophila sechellia strain sech25 U_327, whole genome shotgun sequence
+141681538 37775 0
+0 NIFZ01000334.1 Drosophila sechellia strain sech25 U_328, whole genome shotgun sequence
+141719313 32477 0
+0 NIFZ01000335.1 Drosophila sechellia strain sech25 U_329, whole genome shotgun sequence
+141751790 34727 0
+0 NIFZ01000039.1 Drosophila sechellia strain sech25 U_33, whole genome shotgun sequence
+141786517 39349 0
+0 NIFZ01000336.1 Drosophila sechellia strain sech25 U_330, whole genome shotgun sequence
+141825866 44746 0
+0 NIFZ01000337.1 Drosophila sechellia strain sech25 U_331, whole genome shotgun sequence
+141870612 116498 0
+0 NIFZ01000340.1 Drosophila sechellia strain sech25 U_334, whole genome shotgun sequence
+141987110 26782 0
+0 NIFZ01000341.1 Drosophila sechellia strain sech25 U_335, whole genome shotgun sequence
+142013892 29360 0
+0 NIFZ01000342.1 Drosophila sechellia strain sech25 U_336, whole genome shotgun sequence
+142043252 38333 0
+0 NIFZ01000343.1 Drosophila sechellia strain sech25 U_337, whole genome shotgun sequence
+142081585 37750 0
+0 NIFZ01000344.1 Drosophila sechellia strain sech25 U_338, whole genome shotgun sequence
+142119335 34441 0
+0 NIFZ01000345.1 Drosophila sechellia strain sech25 U_339, whole genome shotgun sequence
+142153776 133665 0
+0 NIFZ01000040.1 Drosophila sechellia strain sech25 U_34, whole genome shotgun sequence
+142287441 28807 0
+0 NIFZ01000346.1 Drosophila sechellia strain sech25 U_340, whole genome shotgun sequence
+142316248 47388 0
+0 NIFZ01000348.1 Drosophila sechellia strain sech25 U_342, whole genome shotgun sequence
+142363636 29008 0
+0 NIFZ01000349.1 Drosophila sechellia strain sech25 U_343, whole genome shotgun sequence
+142392644 40660 0
+0 NIFZ01000350.1 Drosophila sechellia strain sech25 U_344, whole genome shotgun sequence
+142433304 73423 0
+0 NIFZ01000351.1 Drosophila sechellia strain sech25 U_345, whole genome shotgun sequence
+142506727 26043 0
+0 NIFZ01000354.1 Drosophila sechellia strain sech25 U_348, whole genome shotgun sequence
+142532770 63675 0
+0 NIFZ01000355.1 Drosophila sechellia strain sech25 U_349, whole genome shotgun sequence
+142596445 50255 0
+0 NIFZ01000042.1 Drosophila sechellia strain sech25 U_36, whole genome shotgun sequence
+142646700 39229 0
+0 NIFZ01000366.1 Drosophila sechellia strain sech25 U_360, whole genome shotgun sequence
+142685929 111775 0
+0 NIFZ01000367.1 Drosophila sechellia strain sech25 U_361, whole genome shotgun sequence
+142797704 34290 0
+0 NIFZ01000368.1 Drosophila sechellia strain sech25 U_362, whole genome shotgun sequence
+142831994 34512 0
+0 NIFZ01000369.1 Drosophila sechellia strain sech25 U_363, whole genome shotgun sequence
+142866506 43332 0
+0 NIFZ01000370.1 Drosophila sechellia strain sech25 U_364, whole genome shotgun sequence
+142909838 48816 0
+0 NIFZ01000371.1 Drosophila sechellia strain sech25 U_365, whole genome shotgun sequence
+142958654 61369 0
+0 NIFZ01000372.1 Drosophila sechellia strain sech25 U_366, whole genome shotgun sequence
+143020023 46676 0
+0 NIFZ01000374.1 Drosophila sechellia strain sech25 U_368, whole genome shotgun sequence
+143066699 157073 0
+0 NIFZ01000375.1 Drosophila sechellia strain sech25 U_369, whole genome shotgun sequence
+143223772 36738 0
+0 NIFZ01000043.1 Drosophila sechellia strain sech25 U_37, whole genome shotgun sequence
+143260510 21357 0
+0 NIFZ01000376.1 Drosophila sechellia strain sech25 U_370, whole genome shotgun sequence
+143281867 132416 0
+0 NIFZ01000377.1 Drosophila sechellia strain sech25 U_371, whole genome shotgun sequence
+143414283 39056 0
+0 NIFZ01000378.1 Drosophila sechellia strain sech25 U_372, whole genome shotgun sequence
+143453339 113338 0
+0 NIFZ01000379.1 Drosophila sechellia strain sech25 U_373, whole genome shotgun sequence
+143566677 52278 0
+0 NIFZ01000380.1 Drosophila sechellia strain sech25 U_374, whole genome shotgun sequence
+143618955 14423 0
+0 NIFZ01000381.1 Drosophila sechellia strain sech25 U_375, whole genome shotgun sequence
+143633378 34229 0
+0 NIFZ01000044.1 Drosophila sechellia strain sech25 U_38, whole genome shotgun sequence
+143667607 80776 0
+0 NIFZ01000045.1 Drosophila sechellia strain sech25 U_39, whole genome shotgun sequence
+143748383 54667 0
+0 NIFZ01000010.1 Drosophila sechellia strain sech25 U_4, whole genome shotgun sequence
+143803050 75482 0
+0 NIFZ01000046.1 Drosophila sechellia strain sech25 U_40, whole genome shotgun sequence
+143878532 50825 0
+0 NIFZ01000047.1 Drosophila sechellia strain sech25 U_41, whole genome shotgun sequence
+143929357 83731 0
+0 NIFZ01000048.1 Drosophila sechellia strain sech25 U_42, whole genome shotgun sequence
+144013088 26846 0
+0 NIFZ01000049.1 Drosophila sechellia strain sech25 U_43, whole genome shotgun sequence
+144039934 37202 0
+0 NIFZ01000051.1 Drosophila sechellia strain sech25 U_45, whole genome shotgun sequence
+144077136 57690 0
+0 NIFZ01000052.1 Drosophila sechellia strain sech25 U_46, whole genome shotgun sequence
+144134826 35135 0
+0 NIFZ01000053.1 Drosophila sechellia strain sech25 U_47, whole genome shotgun sequence
+144169961 45505 0
+0 NIFZ01000054.1 Drosophila sechellia strain sech25 U_48, whole genome shotgun sequence
+144215466 32600 0
+0 NIFZ01000055.1 Drosophila sechellia strain sech25 U_49, whole genome shotgun sequence
+144248066 23641 0
+0 NIFZ01000011.1 Drosophila sechellia strain sech25 U_5, whole genome shotgun sequence
+144271707 84912 0
+0 NIFZ01000056.1 Drosophila sechellia strain sech25 U_50, whole genome shotgun sequence
+144356619 27709 0
+0 NIFZ01000057.1 Drosophila sechellia strain sech25 U_51, whole genome shotgun sequence
+144384328 25273 0
+0 NIFZ01000058.1 Drosophila sechellia strain sech25 U_52, whole genome shotgun sequence
+144409601 30621 0
+0 NIFZ01000059.1 Drosophila sechellia strain sech25 U_53, whole genome shotgun sequence
+144440222 46889 0
+0 NIFZ01000060.1 Drosophila sechellia strain sech25 U_54, whole genome shotgun sequence
+144487111 29282 0
+0 NIFZ01000062.1 Drosophila sechellia strain sech25 U_56, whole genome shotgun sequence
+144516393 39024 0
+0 NIFZ01000063.1 Drosophila sechellia strain sech25 U_57, whole genome shotgun sequence
+144555417 16634 0
+0 NIFZ01000064.1 Drosophila sechellia strain sech25 U_58, whole genome shotgun sequence
+144572051 18023 0
+0 NIFZ01000065.1 Drosophila sechellia strain sech25 U_59, whole genome shotgun sequence
+144590074 27472 0
+0 NIFZ01000013.1 Drosophila sechellia strain sech25 U_7, whole genome shotgun sequence
+144617546 66881 0
+0 NIFZ01000076.1 Drosophila sechellia strain sech25 U_70, whole genome shotgun sequence
+144684427 52707 0
+0 NIFZ01000077.1 Drosophila sechellia strain sech25 U_71, whole genome shotgun sequence
+144737134 47565 0
+0 NIFZ01000079.1 Drosophila sechellia strain sech25 U_73, whole genome shotgun sequence
+144784699 39348 0
+0 NIFZ01000080.1 Drosophila sechellia strain sech25 U_74, whole genome shotgun sequence
+144824047 56641 0
+0 NIFZ01000081.1 Drosophila sechellia strain sech25 U_75, whole genome shotgun sequence
+144880688 84989 0
+0 NIFZ01000082.1 Drosophila sechellia strain sech25 U_76, whole genome shotgun sequence
+144965677 37065 0
+0 NIFZ01000083.1 Drosophila sechellia strain sech25 U_77, whole genome shotgun sequence
+145002742 82413 0
+0 NIFZ01000084.1 Drosophila sechellia strain sech25 U_78, whole genome shotgun sequence
+145085155 44222 0
+0 NIFZ01000085.1 Drosophila sechellia strain sech25 U_79, whole genome shotgun sequence
+145129377 27835 0
+0 NIFZ01000014.1 Drosophila sechellia strain sech25 U_8, whole genome shotgun sequence
+145157212 44179 0
+0 NIFZ01000087.1 Drosophila sechellia strain sech25 U_81, whole genome shotgun sequence
+145201391 23738 0
+0 NIFZ01000088.1 Drosophila sechellia strain sech25 U_82, whole genome shotgun sequence
+145225129 31058 0
+0 NIFZ01000089.1 Drosophila sechellia strain sech25 U_83, whole genome shotgun sequence
+145256187 72209 0
+0 NIFZ01000090.1 Drosophila sechellia strain sech25 U_84, whole genome shotgun sequence
+145328396 43805 0
+0 NIFZ01000091.1 Drosophila sechellia strain sech25 U_85, whole genome shotgun sequence
+145372201 31209 0
+0 NIFZ01000094.1 Drosophila sechellia strain sech25 U_88, whole genome shotgun sequence
+145403410 46575 0
+0 NIFZ01000095.1 Drosophila sechellia strain sech25 U_89, whole genome shotgun sequence
+145449985 32689 0
+0 NIFZ01000015.1 Drosophila sechellia strain sech25 U_9, whole genome shotgun sequence
+145482674 110447 0
+0 NIFZ01000096.1 Drosophila sechellia strain sech25 U_90, whole genome shotgun sequence
+145593121 43486 0
+0 NIFZ01000098.1 Drosophila sechellia strain sech25 U_92, whole genome shotgun sequence
+145636607 48881 0
+0 NIFZ01000099.1 Drosophila sechellia strain sech25 U_93, whole genome shotgun sequence
+145685488 34214 0
+0 NIFZ01000102.1 Drosophila sechellia strain sech25 U_96, whole genome shotgun sequence
+145719702 67926 0
+0 NIFZ01000104.1 Drosophila sechellia strain sech25 U_98, whole genome shotgun sequence
+145787628 91967 0
+0 NIFZ01000382.1 Drosophila sechellia strain sech25 Y_00, whole genome shotgun sequence
+145879595 114817 0
+0 NIFZ01000383.1 Drosophila sechellia strain sech25 Y_01, whole genome shotgun sequence
+145994412 21131 0
+0 NIFZ01000384.1 Drosophila sechellia strain sech25 Y_02, whole genome shotgun sequence
+146015543 33237 0
+0 NIFZ01000385.1 Drosophila sechellia strain sech25 Y_03, whole genome shotgun sequence
+146048780 103157 0
+0 NIFZ01000386.1 Drosophila sechellia strain sech25 Y_04, whole genome shotgun sequence
+146151937 56082 0
+0 NIFZ01000387.1 Drosophila sechellia strain sech25 Y_05, whole genome shotgun sequence
+146208019 70834 0
+0 NIFZ01000388.1 Drosophila sechellia strain sech25 Y_06, whole genome shotgun sequence
+146278853 90275 0
+0 NIFZ01000389.1 Drosophila sechellia strain sech25 Y_07, whole genome shotgun sequence
+146369128 281811 0
+0 NIFZ01000390.1 Drosophila sechellia strain sech25 Y_08, whole genome shotgun sequence
+146650939 37772 0
+0 NIFZ01000391.1 Drosophila sechellia strain sech25 Y_09, whole genome shotgun sequence
+146688711 66500 0
+0 NIFZ01000392.1 Drosophila sechellia strain sech25 Y_10, whole genome shotgun sequence
+146755211 39296 0
+0 NIFZ01000393.1 Drosophila sechellia strain sech25 Y_11, whole genome shotgun sequence
+146794507 163602 0
+0 NIFZ01000394.1 Drosophila sechellia strain sech25 Y_12, whole genome shotgun sequence
+146958109 132272 0
+0 NIFZ01000395.1 Drosophila sechellia strain sech25 Y_13, whole genome shotgun sequence
+147090381 75765 0
+0 NIFZ01000396.1 Drosophila sechellia strain sech25 Y_14, whole genome shotgun sequence
+147166146 46363 0
+0 NIFZ01000397.1 Drosophila sechellia strain sech25 Y_15, whole genome shotgun sequence
+147212509 55658 0
+0 NIFZ01000398.1 Drosophila sechellia strain sech25 Y_16, whole genome shotgun sequence
+147268167 57061 0
+0 NIFZ01000399.1 Drosophila sechellia strain sech25 Y_17, whole genome shotgun sequence
+147325228 124215 0
+0 NIFZ01000400.1 Drosophila sechellia strain sech25 Y_18, whole genome shotgun sequence
+147449443 93862 0
+0 NIFZ01000401.1 Drosophila sechellia strain sech25 Y_19, whole genome shotgun sequence
+147543305 76386 0
+0 NIFZ01000402.1 Drosophila sechellia strain sech25 Y_20, whole genome shotgun sequence
+147619691 308266 0
+0 NIFZ01000017.1 Drosophila sechellia strain sech25 Y_21, whole genome shotgun sequence
+147927957 179978 0
+0 NIFZ01000116.1 Drosophila sechellia strain sech25 Y_210, whole genome shotgun sequence
+148107935 32437 0
+0 NIFZ01000118.1 Drosophila sechellia strain sech25 Y_212, whole genome shotgun sequence
+148140372 27781 0
+0 NIFZ01000119.1 Drosophila sechellia strain sech25 Y_213, whole genome shotgun sequence
+148168153 21855 0
+0 NIFZ01000120.1 Drosophila sechellia strain sech25 Y_214, whole genome shotgun sequence
+148190008 23645 0
+0 NIFZ01000121.1 Drosophila sechellia strain sech25 Y_215, whole genome shotgun sequence
+148213653 27380 0
+0 NIFZ01000122.1 Drosophila sechellia strain sech25 Y_216, whole genome shotgun sequence
+148241033 16972 0
+0 NIFZ01000123.1 Drosophila sechellia strain sech25 Y_217, whole genome shotgun sequence
+148258005 57908 0
+0 NIFZ01000124.1 Drosophila sechellia strain sech25 Y_218, whole genome shotgun sequence
+148315913 87705 0
+0 NIFZ01000125.1 Drosophila sechellia strain sech25 Y_219, whole genome shotgun sequence
+148403618 67068 0
+0 NIFZ01000166.1 Drosophila sechellia strain sech25 Y_23, whole genome shotgun sequence
+148470686 19151 0
+0 NIFZ01000176.1 Drosophila sechellia strain sech25 Y_24, whole genome shotgun sequence
+148489837 74692 0
+0 NIFZ01000177.1 Drosophila sechellia strain sech25 Y_25, whole genome shotgun sequence
+148564529 51511 0
+0 NIFZ01000178.1 Drosophila sechellia strain sech25 Y_26, whole genome shotgun sequence
+148616040 44055 0
+0 NIFZ01000187.1 Drosophila sechellia strain sech25 Y_27, whole genome shotgun sequence
+148660095 225296 0
+0 NIFZ01000189.1 Drosophila sechellia strain sech25 Y_28, whole genome shotgun sequence
+148885391 361191 0
+0 NIFZ01000223.1 Drosophila sechellia strain sech25 Y_29, whole genome shotgun sequence
+149246582 99838 0
+0 NIFZ01000251.1 Drosophila sechellia strain sech25 Y_30, whole genome shotgun sequence
+149346420 91551 0
+0 NIFZ01000254.1 Drosophila sechellia strain sech25 Y_31, whole genome shotgun sequence
+149437971 77529 0
+0 NIFZ01000257.1 Drosophila sechellia strain sech25 Y_32, whole genome shotgun sequence
+149515500 68804 0
+0 NIFZ01000310.1 Drosophila sechellia strain sech25 Y_33, whole genome shotgun sequence
+149584304 67747 0
+0 NIFZ01000339.1 Drosophila sechellia strain sech25 Y_34, whole genome shotgun sequence
+149652051 359357 0
+0 NIFZ01000347.1 Drosophila sechellia strain sech25 Y_35, whole genome shotgun sequence
+150011408 26202 0
+0 NIFZ01000352.1 Drosophila sechellia strain sech25 Y_36, whole genome shotgun sequence
+150037610 314653 0
+0 NIFZ01000353.1 Drosophila sechellia strain sech25 Y_37, whole genome shotgun sequence
+150352263 32410 0
+0 NIFZ01000041.1 Drosophila sechellia strain sech25 Y_38, whole genome shotgun sequence
+150384673 155845 0
+0 NIFZ01000356.1 Drosophila sechellia strain sech25 Y_380, whole genome shotgun sequence
+150540518 23585 0
+0 NIFZ01000357.1 Drosophila sechellia strain sech25 Y_381, whole genome shotgun sequence
+150564103 36589 0
+0 NIFZ01000358.1 Drosophila sechellia strain sech25 Y_382, whole genome shotgun sequence
+150600692 28750 0
+0 NIFZ01000359.1 Drosophila sechellia strain sech25 Y_383, whole genome shotgun sequence
+150629442 24326 0
+0 NIFZ01000360.1 Drosophila sechellia strain sech25 Y_384, whole genome shotgun sequence
+150653768 37888 0
+0 NIFZ01000361.1 Drosophila sechellia strain sech25 Y_385, whole genome shotgun sequence
+150691656 72329 0
+0 NIFZ01000362.1 Drosophila sechellia strain sech25 Y_386, whole genome shotgun sequence
+150763985 53757 0
+0 NIFZ01000363.1 Drosophila sechellia strain sech25 Y_387, whole genome shotgun sequence
+150817742 70114 0
+0 NIFZ01000364.1 Drosophila sechellia strain sech25 Y_388, whole genome shotgun sequence
+150887856 182863 0
+0 NIFZ01000365.1 Drosophila sechellia strain sech25 Y_389, whole genome shotgun sequence
+151070719 32471 0
+0 NIFZ01000373.1 Drosophila sechellia strain sech25 Y_39, whole genome shotgun sequence
+151103190 300463 0
+0 NIFZ01000050.1 Drosophila sechellia strain sech25 Y_40, whole genome shotgun sequence
+151403653 93797 0
+0 NIFZ01000061.1 Drosophila sechellia strain sech25 Y_41, whole genome shotgun sequence
+151497450 62264 0
+0 NIFZ01000012.1 Drosophila sechellia strain sech25 Y_42, whole genome shotgun sequence
+151559714 220808 0
+0 NIFZ01000066.1 Drosophila sechellia strain sech25 Y_420, whole genome shotgun sequence
+151780522 258203 0
+0 NIFZ01000067.1 Drosophila sechellia strain sech25 Y_421, whole genome shotgun sequence
+152038725 53389 0
+0 NIFZ01000068.1 Drosophila sechellia strain sech25 Y_422, whole genome shotgun sequence
+152092114 68079 0
+0 NIFZ01000069.1 Drosophila sechellia strain sech25 Y_423, whole genome shotgun sequence
+152160193 64877 0
+0 NIFZ01000070.1 Drosophila sechellia strain sech25 Y_424, whole genome shotgun sequence
+152225070 31248 0
+0 NIFZ01000071.1 Drosophila sechellia strain sech25 Y_425, whole genome shotgun sequence
+152256318 30441 0
+0 NIFZ01000072.1 Drosophila sechellia strain sech25 Y_426, whole genome shotgun sequence
+152286759 77908 0
+0 NIFZ01000073.1 Drosophila sechellia strain sech25 Y_427, whole genome shotgun sequence
+152364667 41251 0
+0 NIFZ01000074.1 Drosophila sechellia strain sech25 Y_428, whole genome shotgun sequence
+152405918 28102 0
+0 NIFZ01000075.1 Drosophila sechellia strain sech25 Y_429, whole genome shotgun sequence
+152434020 19167 0
+0 NIFZ01000078.1 Drosophila sechellia strain sech25 Y_43, whole genome shotgun sequence
+152453187 56118 0
+0 NIFZ01000086.1 Drosophila sechellia strain sech25 Y_44, whole genome shotgun sequence
+152509305 201855 0
+0 NIFZ01000092.1 Drosophila sechellia strain sech25 Y_45, whole genome shotgun sequence
+152711160 17618 0
+0 NIFZ01000093.1 Drosophila sechellia strain sech25 Y_46, whole genome shotgun sequence
+152728778 178698 0
+0 NIFZ01000097.1 Drosophila sechellia strain sech25 Y_47, whole genome shotgun sequence
+152907476 71261 0
+0 NIFZ01000100.1 Drosophila sechellia strain sech25 Y_48, whole genome shotgun sequence
+152978737 55411 0
+0 NIFZ01000101.1 Drosophila sechellia strain sech25 Y_49, whole genome shotgun sequence
+153034148 25843 0
+0 NIFZ01000103.1 Drosophila sechellia strain sech25 Y_50, whole genome shotgun sequence
+153059991 24580 0
+0 CM016413.1 Drosophila sechellia strain sech25 mitochondrion, complete sequence, whole genome shotgun sequence
+153084571 18583 0

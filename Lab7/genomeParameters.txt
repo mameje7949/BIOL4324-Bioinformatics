@@ -1,0 +1,19 @@
+### STAR   --runMode genomeGenerate      --genomeDir /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab7   --genomeFastaFiles /project/stuckert/bioinformatics/rnaseq/D.sechellia_GCF_004382195.2.fa      --genomeSAindexNbases 12   --sjdbGTFfile /project/stuckert/bioinformatics/rnaseq/D.sechellia.gff
+### GstrandBit 32
+versionGenome	2.7.4a
+genomeType	Full
+genomeFastaFiles	/project/stuckert/bioinformatics/rnaseq/D.sechellia_GCF_004382195.2.fa 
+genomeSAindexNbases	12
+genomeChrBinNbits	18
+genomeSAsparseD	1
+genomeTransformType	None
+genomeTransformVCF	-
+sjdbOverhang	100
+sjdbFileChrStartEnd	- 
+sjdbGTFfile	/project/stuckert/bioinformatics/rnaseq/D.sechellia.gff
+sjdbGTFchrPrefix	-
+sjdbGTFfeatureExon	exon
+sjdbGTFtagExonParentTranscript	transcript_id
+sjdbGTFtagExonParentGene	gene_id
+sjdbInsertSave	Basic
+genomeFileSizes	243893866 1358421664

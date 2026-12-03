@@ -1,0 +1,20 @@
+#                                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                 accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                         ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+10634at7215_198719_0:0014a5|NODE_14_length_720959_cov_13.666002:698496-700488 -            194 10634                -            194  3.7e-137  442.6   4.1   1   1  4.1e-137  4.1e-137  442.4   4.1     1   194     1   194     1   194 1.00 -
+10634at7215_29029_0:0030ec|NODE_14_length_720959_cov_13.666002:698496-700488  -            194 10634                -            194  3.7e-137  442.6   4.1   1   1  4.1e-137  4.1e-137  442.4   4.1     1   194     1   194     1   194 1.00 -
+10634at7215_42026_0:002b53|NODE_14_length_720959_cov_13.666002:698496-700488  -            194 10634                -            194  3.7e-137  442.6   4.1   1   1  4.1e-137  4.1e-137  442.4   4.1     1   194     1   194     1   194 1.00 -
+10634at7215_7260_0:002c29|NODE_14_length_720959_cov_13.666002:698496-700488   -            194 10634                -            194  3.7e-137  442.6   4.1   1   1  4.1e-137  4.1e-137  442.4   4.1     1   194     1   194     1   194 1.00 -
+10634at7215_7250_0:000436|NODE_14_length_720959_cov_13.666002:698496-700488   -            219 10634                -            194  1.8e-131  424.0  10.3   1   2  1.1e-116  1.1e-116  375.7   4.5     1   178     1   178     1   186 0.96 -
+10634at7215_7250_0:000436|NODE_14_length_720959_cov_13.666002:698496-700488   -            219 10634                -            194  1.8e-131  424.0  10.3   2   2   1.6e-17   1.6e-17   52.3   0.3   163   194   188   219   182   219 0.92 -
+10634at7215_30044_0:0007ad|NODE_14_length_720959_cov_13.666002:698496-700488  -            208 10634                -            194  8.8e-131  421.8  10.7   1   1  4.4e-129  4.4e-129  416.2  10.7     1   194     1   208     1   208 0.96 -
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/10634at7215.hmm
+# Target file:     -
+# Option settings: /usr/bin/hmmsearch --domtblout drosophila_spades/drosophila_odb12/hmmer_output/10634at7215.out --cpu 1 /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/10634at7215.hmm - 
+# Current dir:     /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5
+# Date:            Mon Oct  5 12:48:24 2026
+# [ok]

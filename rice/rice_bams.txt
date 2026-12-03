@@ -1,0 +1,3 @@
+/project/stuckert/mameje/BIOL4324-Bioinformatics/rice/nipponbare.sorted.bam
+/project/stuckert/mameje/BIOL4324-Bioinformatics/rice/indica9311.sorted.bam
+/project/stuckert/mameje/BIOL4324-Bioinformatics/rice/SRR17694630.sorted.bam

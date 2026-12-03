@@ -1,0 +1,16 @@
+#                                                                                                                                       --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                   accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                           ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+36053at7215_2848634_0:0010b3|NODE_167_length_205909_cov_13.155344:140070-140433 -            121 36053                -            119   6.2e-86  271.8   1.9   1   1   6.9e-86   6.9e-86  271.7   1.9     1   119     3   121     3   121 0.99 -
+36053at7215_30044_0:000a0d|NODE_167_length_205909_cov_13.155344:140070-140433   -            121 36053                -            119   6.2e-86  271.8   1.9   1   1   6.9e-86   6.9e-86  271.7   1.9     1   119     3   121     3   121 0.99 -
+36053at7215_42026_0:00220b|NODE_167_length_205909_cov_13.155344:140070-140436   -            122 36053                -            119   6.4e-86  271.8   1.9   1   1   7.1e-86   7.1e-86  271.6   1.9     1   119     4   122     4   122 0.99 -
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/36053at7215.hmm
+# Target file:     -
+# Option settings: /usr/bin/hmmsearch --domtblout drosophila_spades/drosophila_odb12/hmmer_output/36053at7215.out --cpu 1 /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/36053at7215.hmm - 
+# Current dir:     /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5
+# Date:            Mon Oct  5 12:38:57 2026
+# [ok]

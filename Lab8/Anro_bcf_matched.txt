@@ -1,0 +1,7 @@
+/project/stuckert/bioinformatics/popgen/SRR5860573.sorted.bam
+/project/stuckert/bioinformatics/popgen/SRR5860645.sorted.bam
+/project/stuckert/bioinformatics/popgen/SRR5860660.sorted.bam
+/project/stuckert/bioinformatics/popgen/SRR5860661.sorted.bam
+/project/stuckert/bioinformatics/popgen/SRR5860663.sorted.bam
+/project/stuckert/bioinformatics/popgen/SRR5860665.sorted.bam
+/project/stuckert/bioinformatics/popgen/SRR5860676.sorted.bam

@@ -1,0 +1,16 @@
+#                                                                                                                                    --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                        ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+38904at7215_103775_0:000e29|NODE_63_length_361769_cov_13.371589:39305-39932  -            104 38904                -            104   1.5e-71  225.4  22.7   1   1   1.6e-71   1.6e-71  225.2  22.7     1   104     1   104     1   104 0.99 -
+38904at7215_2848634_0:0028c3|NODE_63_length_361769_cov_13.371589:39305-39932 -            104 38904                -            104   1.5e-71  225.4  22.7   1   1   1.6e-71   1.6e-71  225.2  22.7     1   104     1   104     1   104 0.99 -
+38904at7215_7250_0:002d34|NODE_63_length_361769_cov_13.371589:39305-39944    -            108 38904                -            104   1.7e-71  225.2  22.7   1   1   1.9e-71   1.9e-71  225.0  22.7     1   104     5   108     5   108 0.99 -
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/38904at7215.hmm
+# Target file:     -
+# Option settings: /usr/bin/hmmsearch --domtblout drosophila_spades/drosophila_odb12/hmmer_output/38904at7215.out --cpu 1 /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/38904at7215.hmm - 
+# Current dir:     /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5
+# Date:            Mon Oct  5 12:51:00 2026
+# [ok]

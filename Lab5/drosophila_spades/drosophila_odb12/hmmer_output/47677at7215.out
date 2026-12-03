@@ -1,0 +1,17 @@
+#                                                                                                                                   --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                               accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                       ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+47677at7215_7227_0:0017f8|NODE_18_length_613111_cov_13.267500:242335-242701 -            122 47677                -            120   1.5e-54  171.9   0.7   1   1   9.7e-55   1.7e-54  171.7   0.7     2   118     3   119     2   121 0.98 -
+47677at7215_7240_0:001b59|NODE_18_length_613111_cov_13.267500:242335-242701 -            122 47677                -            120   1.5e-54  171.9   0.7   1   1   9.7e-55   1.7e-54  171.7   0.7     2   118     3   119     2   121 0.98 -
+47677at7215_7245_0:002240|NODE_18_length_613111_cov_13.267500:242338-242701 -            121 47677                -            120   1.5e-54  171.8   0.7   1   1   9.4e-55   1.6e-54  171.7   0.7     2   118     2   118     1   120 0.98 -
+47677at7215_7220_0:000e81|NODE_18_length_613111_cov_13.267500:242356-242701 -            115 47677                -            120   3.4e-53  167.5   0.5   1   1   2.1e-53   3.7e-53  167.3   0.5     7   118     1   112     1   114 0.98 -
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/47677at7215.hmm
+# Target file:     -
+# Option settings: /usr/bin/hmmsearch --domtblout drosophila_spades/drosophila_odb12/hmmer_output/47677at7215.out --cpu 1 /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/47677at7215.hmm - 
+# Current dir:     /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5
+# Date:            Mon Oct  5 12:38:01 2026
+# [ok]

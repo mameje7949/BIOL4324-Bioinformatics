@@ -1,0 +1,25 @@
+
+VCFtools - 0.1.18
+(C) Adam Auton and Anthony Marcketta 2009
+
+Parameters as interpreted:
+	--gzvcf dsech_wgs.vcf.gz
+	--fst-window-size 50000
+	--fst-window-step 10000
+	--weir-fst-pop PNF_bcf_matched.txt
+	--weir-fst-pop Anro_bcf_matched.txt
+	--keep PNF_bcf_matched.txt
+	--keep Anro_bcf_matched.txt
+	--out PNF_vs_Anro_50kb
+
+Using zlib version: 1.2.11
+Warning: Expected at least 2 parts in INFO entry: ID=I16,Number=16,Type=Float,Description="Auxiliary tag used for calling, see description of bcf_callret1_t in bam2bcf.h">
+Warning: Expected at least 2 parts in FORMAT entry: ID=DP4,Number=4,Type=Integer,Description="Number of high-quality ref-fwd, ref-reverse, alt-fwd and alt-reverse bases">
+Warning: Expected at least 2 parts in FORMAT entry: ID=DP4,Number=4,Type=Integer,Description="Number of high-quality ref-fwd, ref-reverse, alt-fwd and alt-reverse bases">
+Keeping individuals in 'keep' list
+After filtering, kept 14 out of 32 Individuals
+Outputting Windowed Weir and Cockerham Fst estimates.
+Weir and Cockerham mean Fst estimate: 0.4502
+Weir and Cockerham weighted Fst estimate: 0.66578
+After filtering, kept 100520 out of a possible 100520 Sites
+Run Time = 4.00 seconds

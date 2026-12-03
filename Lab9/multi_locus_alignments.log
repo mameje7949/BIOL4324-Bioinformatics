@@ -1,0 +1,234 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    sabine.rcdc.uh.edu (AVX2, FMA3, 251 GB RAM)
+Command: /project/stuckert/bioinformatics/software/iqtree-3.1.4-Linux/bin/iqtree3_intel -s multi_locus_alignments -B 1000
+Seed:    499099 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Nov  6 18:42:34 2026
+Kernel:  AVX+FMA - 1 threads (28 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 28 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading 5 alignment files...
+Reading alignment file multi_locus_alignments/Adh_aligned.fasta ... Fasta format detected
+Reading fasta file: done in 0.000869989 secs using 73.1% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.0101931 secs using 60.06% CPU
+Alignment has 5 sequences with 4279 columns, 464 distinct patterns
+247 parsimony-informative, 1391 singleton sites, 2641 constant sites
+                         Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.00407e-05 secs using 99.86% CPU
+   1  Drosophila_mauritiana     75.63%    passed      5.06%
+   2  Drosophila_melanogaster   49.66%    failed      0.27%
+   3  Drosophila_sechellia       1.40%    passed     92.21%
+   4  Drosophila_simulans       64.80%    failed      0.00%
+   5  Drosophila_yakuba         74.04%    failed      2.72%
+WARNING: 3 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                     53.11%  3 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file multi_locus_alignments/COI_aligned.fasta ... Fasta format detected
+Reading fasta file: done in 0.00343299 secs using 40.08% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.0341978 secs using 58.9% CPU
+Alignment has 5 sequences with 14945 columns, 102 distinct patterns
+32 parsimony-informative, 271 singleton sites, 14642 constant sites
+                         Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.40667e-05 secs
+   1  Drosophila_mauritiana     96.90%    failed      0.00%
+   2  Drosophila_melanogaster   98.04%    failed      0.00%
+   3  Drosophila_sechellia      96.90%    failed      0.00%
+   4  Drosophila_simulans       96.91%    failed      0.00%
+   5  Drosophila_yakuba          0.01%    failed      0.00%
+WARNING: 4 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                     77.75%  5 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file multi_locus_alignments/G6pd_aligned.fasta ... Fasta format detected
+Reading fasta file: done in 0.00322008 secs using 44.53% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.031975 secs using 50.43% CPU
+Alignment has 5 sequences with 13500 columns, 804 distinct patterns
+256 parsimony-informative, 1840 singleton sites, 11404 constant sites
+                         Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 4.79221e-05 secs using 100.2% CPU
+   1  Drosophila_mauritiana      0.24%    failed      2.07%
+   2  Drosophila_melanogaster   89.57%    failed      0.00%
+   3  Drosophila_sechellia      92.66%    passed     13.55%
+   4  Drosophila_simulans       79.67%    failed      2.20%
+   5  Drosophila_yakuba         86.93%    failed      0.00%
+WARNING: 4 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                     69.81%  4 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file multi_locus_alignments/Rho_aligned.fasta ... Fasta format detected
+Reading fasta file: done in 0.000905037 secs using 68.06% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.0116279 secs using 48.23% CPU
+Alignment has 5 sequences with 4598 columns, 1105 distinct patterns
+492 parsimony-informative, 1956 singleton sites, 2150 constant sites
+                         Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 7.10487e-05 secs using 98.52% CPU
+   1  Drosophila_mauritiana      9.57%    passed     18.58%
+   2  Drosophila_melanogaster   70.66%    failed      2.25%
+   3  Drosophila_sechellia      61.03%    failed      1.12%
+   4  Drosophila_simulans       43.50%    failed      0.00%
+   5  Drosophila_yakuba         35.60%    passed     58.05%
+WARNING: 2 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                     44.07%  3 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file multi_locus_alignments/SdhA_aligned.fasta ... Fasta format detected
+Reading fasta file: done in 0.00090003 secs using 56% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.010982 secs using 82.84% CPU
+Alignment has 5 sequences with 4399 columns, 915 distinct patterns
+323 parsimony-informative, 1544 singleton sites, 2532 constant sites
+                         Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 5.10216e-05 secs using 99.96% CPU
+   1  Drosophila_mauritiana     74.68%    passed     73.96%
+   2  Drosophila_melanogaster   70.52%    failed      0.00%
+   3  Drosophila_sechellia      58.60%    failed      0.00%
+   4  Drosophila_simulans       48.94%    failed      0.01%
+   5  Drosophila_yakuba          6.12%    passed     25.86%
+WARNING: 3 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                     51.77%  3 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 0.000161886 secs using 99.45% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.002 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -90418.114
+2. Current log-likelihood: -90414.633
+3. Current log-likelihood: -90411.501
+4. Current log-likelihood: -90408.712
+5. Current log-likelihood: -90406.201
+6. Current log-likelihood: -90403.927
+7. Current log-likelihood: -90401.858
+8. Current log-likelihood: -90399.965
+9. Current log-likelihood: -90398.231
+10. Current log-likelihood: -90396.638
+11. Current log-likelihood: -90395.169
+12. Current log-likelihood: -90393.812
+13. Current log-likelihood: -90392.554
+14. Current log-likelihood: -90391.387
+15. Current log-likelihood: -90390.301
+16. Current log-likelihood: -90389.288
+Optimal log-likelihood: -90388.341
+Rate parameters:  A-C: 8.99872  A-G: 92.11724  A-T: 33.34614  C-G: 42.59678  C-T: 94.11076  G-T: 1.00000
+Base frequencies:  A: 0.294  C: 0.224  G: 0.220  T: 0.262
+Proportion of invariable sites: 0.106
+Gamma shape alpha: 6.695
+Parameters optimization took 16 rounds (0.158 sec)
+Time for fast ML tree search: 0.458 seconds
+
+NOTE: ModelFinder requires 11 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 41721 epsilon: 0.100) ...
+Akaike Information Criterion:           TVM+F+I
+Corrected Akaike Information Criterion: TVM+F+I
+Bayesian Information Criterion:         TPM2u+F+I
+Best-fit model: TPM2u+F+I chosen according to BIC
+
+All model information printed to multi_locus_alignments.model.gz
+CPU time for ModelFinder: 1.823 seconds (0h:0m:1s)
+Wall-clock time for ModelFinder: 1.843 seconds (0h:0m:1s)
+Generating 1000 samples for ultrafast bootstrap (seed: 499099)...
+
+NOTE: 8 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -90255.307
+Optimal log-likelihood: -90255.301
+Rate parameters:  A-C: 0.85502  A-G: 3.01658  A-T: 0.85502  C-G: 1.00000  C-T: 3.01658  G-T: 1.00000
+Base frequencies:  A: 0.294  C: 0.224  G: 0.220  T: 0.262
+Proportion of invariable sites: 0.051
+Parameters optimization took 1 rounds (0.002 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.000157833 secs using 96.3% CPU
+Computing ML distances took 0.000286 sec (of wall-clock time) 0.000292 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 4.1008e-05 secs
+Constructing RapidNJ tree: done in 3.50475e-05 secs
+Computing RapidNJ tree took 0.000148 sec (of wall-clock time) 0.000000 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -90257.739
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.128 second
+Computing log-likelihood of 3 initial trees ... 0.003 seconds
+Current best score: -90255.301
+
+Do NNI search on 5 best initial trees
+WARNING: NNI search needs unusual large number of steps (5) to converge!
+Finish initializing candidate tree set (5)
+Current best tree score: -90255.301 / CPU time: 0.181
+Number of iterations: 5
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 10 / LogL: -90255.364 / Time: 0h:0m:2s
+WARNING: NNI search needs unusual large number of steps (5) to converge!
+WARNING: NNI search needs unusual large number of steps (5) to converge!
+Iteration 20 / LogL: -90256.650 / Time: 0h:0m:2s
+UPDATE BEST LOG-LIKELIHOOD: -90255.301
+UPDATE BEST LOG-LIKELIHOOD: -90255.301
+Iteration 30 / LogL: -90256.289 / Time: 0h:0m:2s (0h:0m:1s left)
+UPDATE BEST LOG-LIKELIHOOD: -90255.301
+Iteration 40 / LogL: -90255.575 / Time: 0h:0m:2s (0h:0m:1s left)
+WARNING: NNI search needs unusual large number of steps (5) to converge!
+WARNING: NNI search needs unusual large number of steps (5) to converge!
+WARNING: NNI search needs unusual large number of steps (5) to converge!
+UPDATE BEST LOG-LIKELIHOOD: -90255.301
+Iteration 50 / LogL: -90256.783 / Time: 0h:0m:2s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -90275.420
+WARNING: NNI search needs unusual large number of steps (5) to converge!
+Iteration 60 / LogL: -90255.592 / Time: 0h:0m:2s (0h:0m:0s left)
+WARNING: NNI search needs unusual large number of steps (5) to converge!
+WARNING: NNI search needs unusual large number of steps (5) to converge!
+Iteration 70 / LogL: -90256.226 / Time: 0h:0m:2s (0h:0m:0s left)
+Iteration 80 / LogL: -90256.289 / Time: 0h:0m:3s (0h:0m:0s left)
+WARNING: NNI search needs unusual large number of steps (5) to converge!
+Iteration 90 / LogL: -90255.450 / Time: 0h:0m:3s (0h:0m:0s left)
+WARNING: NNI search needs unusual large number of steps (5) to converge!
+Iteration 100 / LogL: -90255.450 / Time: 0h:0m:3s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -90276.111
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 101 ITERATIONS / Time: 0h:0m:3s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -90255.301
+Optimal log-likelihood: -90255.301
+Rate parameters:  A-C: 0.85447  A-G: 3.01684  A-T: 0.85447  C-G: 1.00000  C-T: 3.01684  G-T: 1.00000
+Base frequencies:  A: 0.294  C: 0.224  G: 0.220  T: 0.262
+Proportion of invariable sites: 0.051
+Parameters optimization took 1 rounds (0.003 sec)
+BEST SCORE FOUND : -90255.301
+Creating bootstrap support values...
+Split supports printed to NEXUS file multi_locus_alignments.splits.nex
+Total tree length: 2.247
+
+Total number of iterations: 101
+CPU time used for tree search: 1.400 sec (0h:0m:1s)
+Wall-clock time used for tree search: 1.242 sec (0h:0m:1s)
+Total CPU time used: 3.400 sec (0h:0m:3s)
+Total wall-clock time used: 3.274 sec (0h:0m:3s)
+
+Computing bootstrap consensus tree...
+Reading input file multi_locus_alignments.splits.nex...
+5 taxa and 13 splits.
+Consensus tree written to multi_locus_alignments.contree
+Reading input trees file multi_locus_alignments.contree
+Log-likelihood of consensus tree: -90255.301
+
+Analysis results written to: 
+  IQ-TREE report:                multi_locus_alignments.iqtree
+  Maximum-likelihood tree:       multi_locus_alignments.treefile
+  Likelihood distances:          multi_locus_alignments.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          multi_locus_alignments.splits.nex
+  Consensus tree:                multi_locus_alignments.contree
+  Screen log file:               multi_locus_alignments.log
+
+Date and Time: Fri Nov  6 18:42:37 2026

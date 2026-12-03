@@ -1,0 +1,16 @@
+#                                                                                                                                  --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                              accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                      ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+13683at7215_29029_0:002523|NODE_732_length_23605_cov_13.504424:18296-19612 -            363 13683                -            363  1.7e-263  860.1   0.3   1   1  1.9e-263  1.9e-263  860.0   0.3     1   363     1   363     1   363 1.00 -
+13683at7215_7282_0:00086b|NODE_732_length_23605_cov_13.504424:18296-19612  -            363 13683                -            363  1.7e-263  860.1   0.3   1   1  1.9e-263  1.9e-263  860.0   0.3     1   363     1   363     1   363 1.00 -
+13683at7215_30044_0:00063c|NODE_732_length_23605_cov_13.504424:18296-19615 -            364 13683                -            363  1.7e-263  860.1   0.3   1   1    2e-263    2e-263  860.0   0.3     1   363     2   364     2   364 1.00 -
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/13683at7215.hmm
+# Target file:     -
+# Option settings: /usr/bin/hmmsearch --domtblout drosophila_spades/drosophila_odb12/hmmer_output/13683at7215.out --cpu 1 /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5/mb_downloads/drosophila_odb12/hmms/13683at7215.hmm - 
+# Current dir:     /project/stuckert/mameje/BIOL4324-Bioinformatics/Lab5
+# Date:            Mon Oct  5 12:40:55 2026
+# [ok]

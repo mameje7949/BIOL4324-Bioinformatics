@@ -1,0 +1,15 @@
+[ERROR][1;31m failed to open/build the index[0m
+Traceback (most recent call last):
+  File "/usr/local/bin/compleasm", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/compleasm.py", line 2374, in main
+    args.func(args)
+  File "/usr/local/lib/python3.11/dist-packages/compleasm.py", line 2253, in run
+    mr.Run()
+  File "/usr/local/lib/python3.11/dist-packages/compleasm.py", line 1733, in Run
+    miniprot_output_path = self.miniprot_runner.run_miniprot(self.assembly_path,
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/compleasm.py", line 297, in run_miniprot
+    raise Exception("miniprot exited with non-zero exit code: {}".format(exitcode))
+Exception: miniprot exited with non-zero exit code: 1
