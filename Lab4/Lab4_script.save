@@ -1,0 +1,25 @@
+#Lab 4 Script
+
+#!/bin/bash
+
+if [ ! -f ncbi_dataset.zip ]
+then 
+    echo "File does not exist. Downloading now..."
+    datasets download genome taxon "Drosophila sechellia" --reference --include genome,protein
+
+    echo "Unzipping files..."
+    unzip ncbi_dataset.zip
+
+    esearch -db sra -query '"Drosophila sechellia"[Organism] AND "strategy wgs"[Properties] AND "platform illumina"[Properties]' \
+      | efetch -format xml \
+      | xtract -pattern EXPERIMENT_PACKAGE -element RUN@accession INSTRUMENT_MODEL Center_name RUN@published -block SAMPLE_ATTRIBUTE -if TAG -equals "geo_loc_name" -element VALUE \
+      | head -n 5 \
+      | awk '{print $1}' > accessions.txt
+fi
+
+while read accession
+do
+    prefetch "$accession"
+    fasterq-dump --split-files "$accession"
+
+done < accessions.txt
