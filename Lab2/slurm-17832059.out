@@ -1,0 +1,6 @@
+/var/spool/slurm/slurmd/job17832059/slurm_script: line 2: SBATCH: command not found
+/var/spool/slurm/slurmd/job17832059/slurm_script: line 3: SBATCH: command not found
+/var/spool/slurm/slurmd/job17832059/slurm_script: line 4: SBATCH: command not found
+/var/spool/slurm/slurmd/job17832059/slurm_script: line 5: SBATCH: command not found
+File 1: Taricha_granulosa_subsampled.1.fq is already present.
+File 2: Taricha_granulosa_subsampled.2.fq is already present.
